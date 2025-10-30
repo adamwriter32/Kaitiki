@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "222814254273",
+    "project_id": "kaitiki",
+    "storage_bucket": "kaitiki.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222814254273:android:53e1e4d4b43916f60d5040",
+        "android_client_info": {
+          "package_name": "com.example.kaitiki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3JwBJvn5XNuhthZExPd6U67QUwd9LwgM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
